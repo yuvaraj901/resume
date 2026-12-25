@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V. Yuvaraj | Backend Developer and Industrial IoT Engineer</title>
+<meta name="description" content="V. Yuvaraj connects factory machines with backend software: Node.js, PLC and IoT integration, production monitoring and traceability.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23351923'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='%23C5A46D'%3EVY%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#8b153e94;--bg2:#121014;--deep:#351923;--wine:#873D50;--gold:#C5A46D;--rose:#B77B85;--ivory:#F8F4F1;--steel:#A6A6AA;--muted:#B8ADB1;--line:rgba(255,255,255,.16);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-padding-top:90px;scroll-behavior:smooth}html.lenis{scroll-behavior:auto}
+body{background:var(--bg);color:var(--ivory);font:400 1rem/1.7 -apple-system,BlinkMacSystemFont,Inter,sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.06;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.1}h2{font-size:clamp(2rem,5.5vw,4.2rem);margin-bottom:2.5rem}h3{font-size:1.4rem}
+a{color:var(--gold)}:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.glass{background:rgba(255,255,255,.08);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);border:1px solid var(--line);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 15px 45px rgba(0,0,0,.3)}
+.wine{background:rgba(53,25,35,.48);border-color:rgba(197,164,109,.22)}
+header{position:fixed;top:12px;left:3vw;right:3vw;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:.6rem 1.2rem;border-color:rgba(197,164,109,.35)}
+.logo{font:500 1.3rem Fraunces,serif;text-decoration:none;color:var(--ivory)}
+nav{display:flex;gap:1.6rem;align-items:center}nav a{color:var(--muted);text-decoration:none}nav a:hover,nav a.on{color:var(--rose)}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:40px;border:1px solid var(--gold);color:var(--ivory)!important;background:rgba(53,25,35,.5);text-decoration:none;transition:background .3s}.btn:hover{background:var(--wine)}
+#burger{display:none;background:none;border:0;color:var(--ivory);font:inherit;cursor:pointer}
+.wrap{max-width:1200px;margin:auto;padding:7rem 5vw}
+#home{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+/* Add your own factory photo: --photo:url('factory.jpg') */
+#scene{--photo:none;position:absolute;inset:-8% 0;background:linear-gradient(90deg,rgba(9,9,11,.92),rgba(9,9,11,.35)),var(--photo) center/cover,radial-gradient(circle at 75% 35%,var(--wine),transparent 45%),radial-gradient(circle at 20% 90%,var(--deep),transparent 50%)}
+#scene svg{position:absolute;bottom:8%;right:0;width:min(900px,100%);opacity:.4}
+.hero{position:relative;display:grid;grid-template-columns:1.7fr 1fr;gap:3rem;align-items:center;width:100%}
+.role{color:var(--gold);margin-bottom:1rem}
+h1{font-size:clamp(2.1rem,5.4vw,4.8rem);margin-bottom:1.5rem}h1 span{display:block}h1 em{font-style:normal;color:var(--gold)}
+.lead{max-width:55ch;color:var(--muted);margin-bottom:2rem}.actions{display:flex;flex-wrap:wrap;gap:1rem}
+.stats{padding:2rem}.stats p{padding:1rem 0;border-bottom:1px solid var(--line);color:var(--muted)}.stats b{display:block;font:300 3.4rem Fraunces,serif;color:var(--ivory)}
+.ivory{background:var(--ivory);color:var(--bg2)}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:1.4rem;margin-top:3rem}
+.flow li{position:relative;background:var(--deep);color:var(--ivory);padding:1.4rem .8rem;border-radius:16px;text-align:center;font-size:.85rem;display:grid;place-items:center}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:1.4rem;height:2px;background:linear-gradient(90deg,var(--wine),var(--gold),var(--wine));background-size:200%;animation:run 2s linear infinite}
+.time{border-left:2px solid var(--wine);padding-left:2rem;position:relative}.time::before{content:"";position:absolute;left:-8px;top:2rem;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+.panel{padding:2rem}ul{padding-left:1.1rem}.cols{columns:2;gap:3rem;margin-top:1rem}
+.project{display:grid;grid-template-columns:1fr 1fr;align-items:center;margin-bottom:5rem}
+.art{aspect-ratio:6/3;border-radius:24px;overflow:hidden;position:relative;background:linear-gradient(rgba(197,164,109,.1) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(197,164,109,.1) 1px,transparent 1px) 0 0/40px 40px,radial-gradient(circle at 30% 30%,var(--wine),var(--deep) 45%,var(--bg2))}
+.art span{position:absolute;left:6rem;bottom:5.5rem;font:300 clamp(2rem,5vw,4rem) Fraunces,serif;color:var(--gold);transition:transform .6s}.project:hover .art span{transform:translateY(-12px)}
+.info{margin-left:-3rem;position:relative;padding:2rem}.project:nth-child(even) .art{order:2}.project:nth-child(even) .info{margin:0 -3rem 0 0;z-index:1}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin-top:1rem}.tags li{border:1px solid rgba(197,164,109,.35);border-radius:20px;padding:0 .7rem;font-size:.82rem}
+summary{cursor:pointer;color:var(--gold);margin:1rem 0 .5rem}.meta{color:var(--steel)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.2rem;background:linear-gradient(rgba(197,164,109,.1) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(197,164,109,.1) 1px,transparent 1px) 0 0/40px 40px,radial-gradient(circle at 30% 30%,var(--wine),var(--deep) 45%,var(--bg2))}
+#contact{background:radial-gradient(circle at 70% 20%,var(--wine),var(--deep) 40%,var(--bg))}
+footer{padding:2rem;text-align:center;color:var(--steel)}
+#dot{position:fixed;left:0;top:0;width:28px;height:28px;margin:-14px;border:1px solid var(--gold);border-radius:50%;pointer-events:none;z-index:50;opacity:0}
+@keyframes run{to{background-position:-200% 0}}
+@media(max-width:900px){#burger{display:block}nav{display:none;position:absolute;top:110%;left:0;right:0;flex-direction:column;padding:1.5rem;background:var(--bg2);border-radius:20px}nav.open{display:flex}
+.hero,.project{grid-template-columns:1fr}.project:nth-child(n) .art{order:0}.project:nth-child(n) .info{margin:-2rem .7rem 0;z-index:1}.flow{grid-template-columns:1fr}.flow li:not(:last-child)::after{left:50%;top:100%;width:2px;height:1.4rem;background:var(--gold)}.cols{columns:1}.glass{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}#dot{display:none}}
+
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}#dot{display:none}}
+</style></head><body>
+<div id="dot" aria-hidden="true"></div>
+<header class="glass"><a class="logo" href="#home">V. Yuvaraj</a><button id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="btn" href="#contact">Let’s talk</a></nav></header>
+<main>
+<section id="home"><div id="scene" aria-hidden="true">
+<svg viewBox="0 0 600 340" fill="none" stroke="#C5A46D" stroke-width="2"><path d="M20 290H580M20 315H580"/><path d="M360 285l-10-60 50-120 100-30 30 50M385 285l-5-55 45-100 75-22"/><circle cx="400" cy="105" r="16"/><circle cx="500" cy="75" r="14"/><circle cx="350" cy="225" r="18"/><path d="M530 125l-18 35m18-35l22 32"/><path d="M60 250h60v40H60zM180 250h60v40h-60zM490 250h60v40h-60z"/><path d="M0 60H180l40 40H300" stroke="#B77B85" stroke-dasharray="4 8"/></svg></div>
+<div class="wrap hero"><div>
+<p class="role reveal">Backend Developer / Industrial IoT Engineer</p>
+<h1><span class="reveal">Building <em>digital systems.</em></span><span class="reveal">Connecting <em>real worlds.</em></span></h1>
+<p class="lead reveal">I'm V. Yuvaraj, a Backend Developer and Team Lead specializing in Node.js, industrial automation, IoT integration, PLC communication, production monitoring and traceability systems.</p>
+<div class="actions reveal"><a class="btn magnet" href="#projects">Explore my work</a><a class="btn magnet" id="cv" href="#">Download resume</a></div><p id="note" role="status"></p></div>
+<aside class="glass wine stats reveal"><p><b>4+</b>Years at Hawfinch</p><p><b>9</b>Industrial projects</p><p><b>6</b>Client companies</p></aside></div></section>
+<section id="about" class="ivory"><div class="wrap"><h2>Where industry meets intelligence.</h2>
+<p>At Hawfinch since February 2022, I have moved data from the factory floor into software people can act on: Energy Management System and OEE monitoring first, then machine data collection, operator guidance and live production-line monitoring.</p>
+<ol class="flow reveal"><li>Industrial machines</li><li>PLC automation</li><li>Communication protocols</li><li>Backend systems</li><li>Database</li><li>Real-time dashboard</li></ol></div></section>
+<section id="experience" class="wrap"><h2>Professional journey.</h2><div class="time"><article class="glass panel reveal"><h3>Backend Developer and Team Lead</h3><p class="meta">Hawfinch Technologies, February 2022 to present</p>
+<ul class="cols"><li>Develop and maintain backend applications using Node.js.</li><li>Design and implement REST APIs.</li><li>Integrate PLCs, IoT devices and industrial machines.</li><li>Develop production monitoring and traceability applications.</li><li>Implement database storage and real-time data communication.</li><li>Support team members and coordinate project delivery.</li><li>Participate in technical architecture and design planning.</li><li>Troubleshoot industrial communication and software issues.</li></ul>
+<p style="margin-top:1.5rem;color:var(--gold)">Collaboration &amp; Partnership Excellence Award: certificate and trophy from Hawfinch Technologies.</p></article></div></section>
+<section id="projects" class="wrap"><h2>Selected industrial projects.</h2><div id="list"></div></section>
+<section id="skills" class="wrap"><h2>My engineering toolkit.</h2><div class="grid" id="kit"></div></section>
+<section id="education" class="ivory"><div class="wrap"><h2>Education</h2><h3>Master of Computer Applications (MCA)</h3><p>K.L.N. College of Engineering, Madurai, 2018 to 2020</p></div></section>
+<section id="contact"><div class="wrap"><h2>Let’s build something meaningful.</h2><p class="lead">For backend development, industrial automation and connected manufacturing solutions, let's connect.</p>
+<div class="actions"><a class="btn magnet" href="mailto:vyuvaraj0804@gmail.com">vyuvaraj0804@gmail.com</a><a class="btn magnet" href="tel:+919043273901">+91 90432 73901</a><a class="btn magnet" id="li" target="_blank" href="https://www.linkedin.com/in/vyuvaraj0804/">LinkedIn</a></div><p class="meta" style="margin-top:2rem">Hosur, Tamil Nadu, India</p></div></section>
+</main><footer>© 2026 V. Yuvaraj</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+const RESUME='', LINKEDIN=''; // add 'resume.pdf' and your profile URL
+const PROJECTS = [
+  ['Live Monitoring & Assistant System','ABB','Feb 2025 to present','PLC,M-TCP,WebSockets,REST APIs,MSSQL',['Implemented production-line monitoring using M-TCP PLC communication.','Developed PLC read/write operations.','Integrated WebSockets and REST APIs.','Implemented previous-station result validation across 21 stations.','Stored production data in MSSQL.']],
+  ['Barcode Based Detect System','IFutureVision','Aug 2024 to Nov 2024','Barcode,TCP',['Integrated DataMan barcode scanner through TCP communication.','Implemented barcode validation.','Displayed product information.','Validated OK/NOK counts against SAP numbers.']],
+  ['Operator Guidance System','BOSCH','Mar 2024 to Apr 2024','React.js,Node.js,WebSockets',['Implemented part-number change handling.','Developed operator guidance screens.','Integrated React.js and Node.js with WebSockets.']],
+  ['Cap Sealer Testing Software','ENERCON','Feb 2024 to Jun 2024','Machine integration',['Integrated machine commands.','Collected real-time testing results.','Stored machine testing data.']],
+  ['Smart Operator Assistant System','BOSCH','Nov 2023 to Jan 2024','REST APIs',['Developed flow-control APIs.','Implemented workflow management.']],
+  ['Conditional Based Monitoring System','Titan','May 2023 to Nov 2023','IoT,MSSQL,Machine integration',['Configured IoT2050 gateway.','Integrated industrial machines.','Collected machine data and stored it in MSSQL.']],
+  ['Data Monitoring & Collection','AVTEC','Feb 2023 to Apr 2023','IoT,REST APIs,Machine integration',['Collected real-time machine data.','Integrated external APIs and IoT devices.']],
+  ['Energy Management System','Hawfinch','Jun 2022 to Jan 2023','Energy monitoring',['Developed energy monitoring software.','Analyzed energy consumption.','Identified energy-saving opportunities.']],
+  ['Overall Equipment Effectiveness (OEE)','Hawfinch','Mar 2022 to May 2022','OEE',['Implemented manufacturing performance monitoring.','Tracked downtime, speed losses and defects.']]
+];
+const KIT={'Frontend':'HTML5, CSS3, JavaScript, React.js, Bootstrap, Axios, Figma','Backend':'Node.js, Express.js, REST APIs, WebSockets, Microservices, Schema Development','Programming':'JavaScript, Python, SQL','Database':'MySQL, PostgreSQL, MSSQL, Sequelize','Industrial automation':'PLC Integration, Siemens S7-300/1200, ABB PLC, Delta PLC, KEPServerEX, M-TCP Communication, IoT Devices, Barcode Scanner Integration, Energy Meter Integration, Industrial Machine Communication','Communication':'Modbus RTU/TCP, OPC UA, MQTT, TCP/IP, UDP, RS-232, WebSocket','Tools':'Docker, Git, Linux, Postman, VS Code, VMware, PuTTY, Hercules, Modbus Poll, ModSim'};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const tags=a=>'<ul class="tags">'+a.map(t=>`<li>${t}</li>`).join('')+'</ul>';
+$('#list').innerHTML=PROJECTS.map(([t,c,w,tech,pts])=>`<article class="project reveal"><div class="art" aria-hidden="true"><span>${c||(t.includes('OEE')?'OEE':'Energy')}</span></div><div class="info glass wine"><h3>${t}</h3><p class="meta">${c?c+', ':''}${w}</p><details><summary>Project details</summary><ul>${pts.map(p=>`<li>${p}</li>`).join('')}</ul></details>${tags(tech.split(','))}</div></article>`).join('');
+$('#kit').innerHTML=Object.entries(KIT).map(([k,v])=>`<article class="glass panel reveal"><h3>${k}</h3>${tags(v.split(', '))}</article>`).join('');
+const menu=$('#menu'),burger=$('#burger');
+const setMenu=o=>{menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)};
+burger.onclick=()=>setMenu(!menu.classList.contains('open'));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+if(RESUME){$('#cv').href=RESUME;$('#cv').download=''}else $('#cv').onclick=e=>{e.preventDefault();$('#note').textContent='The resume is not uploaded yet. Please email me to request it.'};
+if(LINKEDIN){Object.assign($('#li'),{href:LINKEDIN,textContent:'LinkedIn',target:'_blank',rel:'noopener'})}
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,desk=matchMedia('(pointer: fine) and (min-width: 901px)').matches;
+let lenis;
+if(!calm&&window.Lenis){lenis=new Lenis();const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{setMenu(false);if(lenis&&a.hash&&a.id!=='cv'){e.preventDefault();lenis.scrollTo(a.hash,{offset:-80})}}));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('nav a:not(.btn)').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55%'});
+$$('main>section').forEach(s=>spy.observe(s));
+if(!calm&&window.gsap&&window.ScrollTrigger){
+ gsap.registerPlugin(ScrollTrigger);if(lenis)lenis.on('scroll',ScrollTrigger.update);
+ $$('.reveal').forEach(el=>gsap.from(el,{y:40,autoAlpha:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%',once:true}}));
+ gsap.from('.flow li',{scale:.8,stagger:.15,scrollTrigger:{trigger:'.flow',start:'top 80%'}});
+ gsap.from('.time',{clipPath:'inset(0 0 100% 0)',ease:'none',scrollTrigger:{trigger:'.time',start:'top 85%',end:'top 30%',scrub:true}});
+ if(desk){gsap.to('#scene',{yPercent:7,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
+  $$('.art').forEach(a=>gsap.from(a,{clipPath:'inset(12% 12% 12% 12% round 24px)',scrollTrigger:{trigger:a,start:'top 90%',end:'top 45%',scrub:true}}))}
+}
+if(!calm&&desk){
+ addEventListener('pointermove',e=>{$('#dot').style.opacity=1;$('#dot').style.transform=`translate(${e.clientX}px,${e.clientY}px)`});
+ $$('.magnet').forEach(b=>{b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.x-r.width/2)*.15}px,${(e.clientY-r.y-r.height/2)*.25}px)`};b.onpointerleave=()=>b.style.transform=''});
+}
+</script></body></html>
